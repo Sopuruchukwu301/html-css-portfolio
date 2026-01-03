@@ -1,0 +1,2 @@
+let name = "Sopuruchukwu";
+console.log("Welcome to my GitHub, " + name);
